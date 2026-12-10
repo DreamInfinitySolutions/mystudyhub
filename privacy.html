@@ -31,7 +31,7 @@ nav a{margin-right:14px;font-weight:600}
 <h2>2. Where your data is kept</h2>
 <ul>
 <li>Your study data and profile are saved <b>on your phone</b>.</li>
-<li>If you choose <b>Backup</b>, a copy is saved in Google Firebase Realtime Database (Asia-Southeast, Singapore), linked to your account, so you can restore it on another phone.</li>
+<li>When you are logged in, your profile and study data are saved automatically in Google Firebase Realtime Database (Asia-Southeast, Singapore), linked to your account, so you can restore them on another phone. Your Gemini API key, AI chats and profile photo are <b>not</b> saved to your account. They stay on your phone.</li>
 <li>Login is handled by Firebase Authentication (email and password, or Google Sign-In).</li>
 </ul>
 
@@ -46,7 +46,7 @@ nav a{margin-right:14px;font-weight:600}
 <h2>4. Other services the app uses</h2>
 <ul>
 <li><b>Google Firebase and Google Sign-In</b> for login and backup (see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>).</li>
-<li><b>Google Gemini API</b> for the AI assistant. It works only if you add your own key and are 18 or older. Your question and any attached file are sent to Google to get an answer. Your key stays on your phone.</li>
+<li><b>Google Gemini API</b> for the AI assistant. It works only if you add your own key and are 18 or older. Your question and any attached file are sent to Google to get an answer. Your key stays on your phone. Files larger than 5 MB are uploaded to Google's file storage, which keeps them for 48 hours.</li>
 <li><b>GitHub</b> hosts the public news headlines file that the Current affairs screen loads. Headlines come from news publishers. Tapping one opens the publisher's website, which has its own privacy policy.</li>
 <li><b>Websites you open</b> in the in-app browser, such as university sites and YouTube, are run by other companies with their own policies.</li>
 </ul>
