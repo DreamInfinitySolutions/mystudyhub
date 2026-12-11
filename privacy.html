@@ -21,7 +21,8 @@ nav a{margin-right:14px;font-weight:600}
 
 <h2>1. Information we handle</h2>
 <ul>
-<li><b>Profile:</b> your name, state, board, level, course, university, college and date of birth.</li>
+<li><b>Profile:</b> your name, profile photo, state, board, level, course, university, college and date of birth.</li>
+<li><b>Profile picture:</b> if you choose one, the app reads only that one picture from your gallery, makes it small (about 160 pixels) and saves it on your phone. When you are logged in, it is backed up with your profile to your account. It is shown only to you inside the app. The app does not look at your other photos. You can change the picture at any time in Profile, and deleting your account deletes the backed up picture.</li>
 <li><b>Study data:</b> tasks, notes, goals, timetable, attendance, tests, results, assignments, timer history and app settings.</li>
 <li><b>Account:</b> your email address and a user ID, if you log in with email or Google.</li>
 <li><b>AI assistant data:</b> your questions, any file you attach, and your own Gemini API key (see section 4).</li>
@@ -31,7 +32,8 @@ nav a{margin-right:14px;font-weight:600}
 <h2>2. Where your data is kept</h2>
 <ul>
 <li>Your study data and profile are saved <b>on your phone</b>.</li>
-<li>When you are logged in, your profile and study data are saved automatically in Google Firebase Realtime Database (Asia-Southeast, Singapore), linked to your account, so you can restore them on another phone. Your Gemini API key, AI chats and profile photo are <b>not</b> saved to your account. They stay on your phone.</li>
+<li>When you are logged in, your profile and study data are saved automatically in Google Firebase Realtime Database (Asia-Southeast, Singapore), linked to your account, so you can restore them on another phone. Your profile photo is saved with your profile. Your Gemini API key and AI chats are <b>not</b> saved to your account. They stay on your phone.</li>
+<li><b>Profile picture:</b> if you choose a picture, the app keeps a small copy (about 160 pixels wide) of it. It is saved on your phone and, when you are logged in, in your account with your profile, so it comes back on a new phone. It is deleted when you delete your account. You can change it at any time in your profile.</li>
 <li>Login is handled by Firebase Authentication (email and password, or Google Sign-In).</li>
 </ul>
 
@@ -45,7 +47,7 @@ nav a{margin-right:14px;font-weight:600}
 
 <h2>4. Other services the app uses</h2>
 <ul>
-<li><b>Google Firebase and Google Sign-In</b> for login and backup (see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>).</li>
+<li><b>Google Firebase and Google Sign-In</b> for login and backup (see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>). If you log in with Google, we receive only your email address and a user ID from Google. We use them only to log you in and to link your backup to your account. We do not share them with anyone else.</li>
 <li><b>Google Gemini API</b> for the AI assistant. It works only if you add your own key and are 18 or older. Your question and any attached file are sent to Google to get an answer. Your key stays on your phone. Files larger than 5 MB are uploaded to Google's file storage, which keeps them for 48 hours.</li>
 <li><b>GitHub</b> hosts the public news headlines file that the Current affairs screen loads. Headlines come from news publishers. Tapping one opens the publisher's website, which has its own privacy policy.</li>
 <li><b>Websites you open</b> in the in-app browser, such as university sites and YouTube, are run by other companies with their own policies.</li>
